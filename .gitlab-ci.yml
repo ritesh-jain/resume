@@ -1,0 +1,39 @@
+image: registry.gitlab.com/islandoftex/images/texlive:latest
+
+stages:
+  - setup
+  - build
+  - deploy
+
+setup:
+  stage: setup
+  only:
+    - cicd
+  script:
+    - echo "Cleaning up old files..."
+    - rm -rf ./out
+    - mkdir out
+  artifacts:
+    paths:
+      - out/
+
+build:
+  stage: build
+  only:
+    - cicd
+  script:
+    - echo "Building..."
+    - lualatex -output-directory=./out/ ./src/main.tex
+    - mkdir out/dist
+    - mv out/main.pdf out/dist/resume.pdf
+  artifacts:
+    paths:
+      - out/
+
+deploy:
+  stage: deploy
+  only:
+    - cicd
+  script:
+    - apt-get update -qq && apt-get install -y -qq lftp
+    - lftp -c "set ftp:ssl-allow no; open -u $FTP_USERNAME,$FTP_PASSWORD $FTP_HOST; mirror -Rev out/dist/ $FTP_PATH  --ignore-time --parallel=10 --exclude-glob .git* --exclude .git/"
