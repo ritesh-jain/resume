@@ -9,7 +9,12 @@
 \begin{document}
 
     \begin{luacode}
-       tex.print("Hello")
+        require("lualibs.lua")
+        local dataFile = io.open('data.json', 'r')
+        local dataString = dataFile:read('*a')
+        dataFile:close()
+        data =  utilities.json.tolua(dataString)
+        tex.print("Hello")
     \end{luacode}
-
+    \luadirect{tex.sprint(data['world'])}
 \end{document}
