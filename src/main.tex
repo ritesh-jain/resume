@@ -10,7 +10,7 @@
 
     \begin{luacode}
         require("lualibs.lua")
-        local dataFile = io.open('data.json', 'r')
+        local dataFile = io.open('./data.json', 'r')
         local dataString = dataFile:read('*a')
         dataFile:close()
         data =  utilities.json.tolua(dataString)
