@@ -1,4 +1,15 @@
+% !TEX encoding = UTF-8
+% !TEX program = Lualatex
 \documentclass[12pt]{article}
+
+% The luacode package lets you read data from a json file
+\usepackage{luacode}
+
+
 \begin{document}
- Hello world!
+
+    \begin{luacode}
+       tex.print("Hello")
+    \end{luacode}
+
 \end{document}
