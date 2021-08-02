@@ -12,6 +12,7 @@ setup:
     - echo "Cleaning up old files..."
     - rm -rf ./out
     - mkdir out
+    - ls -l
   artifacts:
     paths:
       - out/
