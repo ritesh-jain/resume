@@ -25,7 +25,6 @@ build:
   script:
     - echo "Building..."
     - lualatex -output-directory=./out/ ./src/main.tex
-    - lualatex -output-directory=./out/ ./src/main.tex
     - mkdir out/dist
     - mv out/main.pdf out/dist/resume.pdf
   artifacts:
