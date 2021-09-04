@@ -1,0 +1,10 @@
+% ----- ABOUT ME -----
+
+\sectionTitle{About Me}
+\begin{quote}
+    \tolerance=1
+    \emergencystretch=\maxdimen
+    \hyphenpenalty=10000
+    \hbadness=10000
+    \luadirect{tex.sprint("\\sloppy{"..data['aboutMe'].."}")}
+\end{quote}
