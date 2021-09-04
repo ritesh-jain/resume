@@ -20,5 +20,34 @@
     % Place the header component at the top.
     \input{./src/sections/header}
 
+    % We divide the page into two columns.
+    % Left  - 25% of width - for Profile picture.
+    % Right - 75% of width - for Info.
+    % Middle column (0 width) is for padding.
+    \columnratio{0.25, 0, 0.75}
+
+    % Start a 3-column layout.
+    % Middle column is just for padding b/w left and right.
+    \begin{paracol}{3}
+
+        % ----------- Left side column --------------
+
+        % ----- Areas of Interest -----
+        \createCVSection{interests}{data['interests']}
+
+        % ----- Technical Skills -----
+        \createCVSection{tech. skills}{data['techSkills']}
+
+        % ----- Programming Languages -----
+        \createCVSection{languages}{data['languages']}
+
+        % ----- Frameworks -----
+        \createCVSection{frameworks}{data['frameworks']}
+
+        % ----- Web Technologies -----
+        \createCVSection{web tech.}{data['webTech']}
+
+    \end{paracol}
+
 
 \end{document}
