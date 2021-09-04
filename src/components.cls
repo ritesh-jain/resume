@@ -22,16 +22,44 @@
 \RequirePackage{xcolor}
 \RequirePackage{tikz}
 \RequirePackage[skins]{tcolorbox}
+\usepackage{paracol}
 
 
 
 % ----- Components ----- %
 
+% Common Components
+
+\newcommand{\sectionTitle}[2][]{%
+    \bigskip
+    \bigskip
+    \ifstrequal{#1}{}{}{\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\input{#1}}}%
+    {\color{secondaryColor}\cvsectionfont\MakeUppercase{#2}}\\[-1ex]
+    {\color{secondaryColor}\rule{\linewidth}{2pt}\par}\medskip
+}
+
+\newcommand{\tagButton}[1]{
+    \vspace{0.15ex}
+    \tikz[baseline]\node[anchor=base,draw=secondaryColor,rounded corners,inner xsep=1ex,inner ysep=0.75ex,text height=1.5ex,text depth=.25ex]{#1};
+}
+
+\newcommand{\createCVSection}[2]{%
+    \sectionTitle{#1}
+
+    \directlua{
+        for key,value in ipairs(#2) do
+            tex.print("\\tagButton{"..value.."}")
+        end
+    }
+}
+
 % Header Components.
+
 \newcommand{\makeHeaderInfoTag}[2]{%
     \mbox{\color{secondaryColor}~#1\color{primaryColorDark}#2}
     \hspace{2em}
 }
+
 \newcommand{\makeHeaderLinkTag}[3]{%
     \mbox{\color{secondaryColor}~#1\href{#3#2}{\color{primaryColorDark}#2}}
     \hspace{2em}

@@ -10,6 +10,64 @@
         "linkedinID": "ritesh-jain",
         "githubID": "PlaceHolder",
         "webSite": "www.riteshjain.ml"
-    }
+    },
+
+    "interests": [
+        "Web Development",
+        "DevOps",
+        "Automation",
+        "IoT",
+        "AI/ML",
+        "Firmware",
+        "Embedded Systems"
+    ],
+
+    "techSkills": [
+        "Cross-Platform ",
+        "GIT",
+        "Unit Testing",
+        "SQL",
+        "NoSqL",
+        "AWS",
+        "CI/CD",
+        "Docker"
+    ],
+
+    "languages": [
+        "JavaScript",
+        "TypeScript",
+        "Java",
+        "Python",
+        "PHP",
+        "Shell Script (bash)",
+        "LaTeX"
+    ],
+
+    "frameworks": [
+        "Node.js",
+        "Angular",
+        "React",
+        "Vue.js",
+        "NestJS",
+        "Express",
+        "Ionic",
+        "jQuery",
+        "Electron",
+        "TensorFlow",
+        "Keras",
+        "JavaFX"
+    ],
+
+    "webTech": [
+        "HTML",
+        "CSS",
+        "SASS",
+        "LESS",
+        "JSON",
+        "XML",
+        "REST",
+        "PWAs",
+        "SPA"
+    ]
 
 }
