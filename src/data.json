@@ -1,3 +1,15 @@
 {
-    "world": " World!"
+
+    "personalData": {
+        "fullName": "Ritesh Jain",
+        "jobTitle": "Fullstack Developer",
+        "profilePic": "./src/res/profile_pic",
+        "emailID": "riteshjain@mail.com",
+        "mobileNo": "+91-8448138800",
+        "currentLocation": "Noida, India",
+        "linkedinID": "ritesh-jain",
+        "githubID": "PlaceHolder",
+        "webSite": "www.riteshjain.ml"
+    }
+
 }

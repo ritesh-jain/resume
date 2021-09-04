@@ -4,3 +4,26 @@
 % Setting the basic page layout
 \documentclass[10pt,a4paper,ragged2e,withhyper]{src/components}
 \geometry{left=1.2cm,right=1.2cm,top=1cm,bottom=1cm,columnsep=0.75cm}
+
+%% Setting Fonts
+\usepackage[rm]{roboto}
+\usepackage[defaultsans]{lato}
+\renewcommand{\familydefault}{\sfdefault}
+
+%% Setting Colors
+\definecolor{primaryColor}{HTML}{343A40}
+\definecolor{secondaryColor}{HTML}{420BAD}
+\definecolor{pageColor}{HTML}{EEEEEE}
+
+\colorlet{primaryColorDark}{primaryColor!75!black}
+\colorlet{primaryColorLight}{primaryColor!75}
+\colorlet{secondaryColorDark}{secondaryColor!75!black}
+\colorlet{secondaryColorLight}{secondaryColor!75}
+
+
+\AtBeginDocument{%
+    \pagestyle{empty}
+    \pagecolor{pageColor}
+    \color{primaryColor}
+    \raggedright
+}
