@@ -1,5 +1,4 @@
 {
-
     "personalData": {
         "fullName": "Ritesh Jain",
         "jobTitle": "Fullstack Developer",
@@ -68,6 +67,16 @@
         "REST",
         "PWAs",
         "SPA"
-    ]
+    ],
 
+    "aboutMe": "Motivated full-stack software developer with 5+ years of experience. Proficient at managing all stages of the software development life-cycle.",
+
+    "education": [
+        {
+            "degree": "M.Sc.(Integrated) Chemistry",
+            "institution": "IIT Kanpur",
+            "date": "2016",
+            "grade": "CPI: 5.8"
+        }
+    ]
 }
