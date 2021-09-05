@@ -1,5 +1,4 @@
 {
-
     "personalData": {
         "fullName": "Ritesh Jain",
         "jobTitle": "Fullstack Developer",
@@ -68,6 +67,14 @@
         "REST",
         "PWAs",
         "SPA"
-    ]
+    ],
 
+    "education": [
+        {
+            "degree": "M.Sc.(Integrated) Chemistry",
+            "institution": "IIT Kanpur",
+            "date": "2016",
+            "grade": "CPI: 5.8"
+        }
+    ]
 }
