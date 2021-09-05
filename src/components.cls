@@ -59,7 +59,7 @@
     \textcolor{secondaryColorLight}{\hdashrule{\linewidth}{0.6pt}{0.5ex}}\medskip
 }
 
-\newcommand{\createCVSection}[2]{%
+\newcommand{\createTagsSection}[2]{%
     \sectionTitle{#1}
 
     \directlua{
