@@ -43,7 +43,7 @@
     \tikz[baseline]\node[anchor=base,draw=secondaryColor,rounded corners,inner xsep=1ex,inner ysep=0.75ex,text height=1.5ex,text depth=.25ex]{#1};
 }
 
-\newcommand{\createCVSection}[2]{%
+\newcommand{\createTagsSection}[2]{%
     \sectionTitle{#1}
 
     \directlua{
