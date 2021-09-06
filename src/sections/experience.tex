@@ -1,0 +1,25 @@
+% ----- EXPERIENCE -----
+\sectionTitle{Experience}
+
+\directlua{
+    for key,value in ipairs(data['experience']) do
+
+        if (key>1) then
+            tex.print("\\divider")
+        end
+
+        tex.print("\\listItemTitle{"..value['company'].."}")
+        tex.print("\\listItemSubtitle{"..value['position'].."}")
+        tex.print("\\listItemDate{"..value['duration'].."}")
+        tex.print("\\smallskip\\normalsize")
+        tex.print("\\experienceInfo{"..value['companyInfo'].."}")
+        tex.print("\\experiencePlace{"..value['location'].."}")
+        tex.print("\\medskip\\normalsize")
+
+        tex.print("\\begin{itemize}")
+        for detailKey,detailValue in ipairs(value['details']) do
+            tex.print("\\color{secondaryColor}\\item{"..detailValue.."}")
+        end
+        tex.print("\\end{itemize}")
+    end
+}
