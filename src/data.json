@@ -78,5 +78,52 @@
             "date": "2016",
             "grade": "CPI: 5.8"
         }
+    ],
+
+    "experience": [
+        {
+            "position": "Senior Software Developer",
+            "company": "Gameskraft",
+            "duration": "March 2020 - Present",
+            "companyInfo": "India’s fastest-growing online gaming company",
+            "location": "Bengaluru",
+            "details": [
+                "Handled development and maintenance responsibility of Payments page.",
+                "Integrated various payment gateways. Implemented UPI Intent based payment mode from scratch."
+            ]
+        },
+        {
+            "position": "Software Developer",
+            "company": "Amar Ujala",
+            "duration": "June 2019 - Feb 2020",
+            "companyInfo": "Media and Publication company",
+            "location": "Noida",
+            "details": [
+                "Spearheaded the Ujala-Care project. Handled full responsibility of the project and reported directly to the CTO.",
+                "Created cross platform mobile apps for Android and iOS. Also wrote the server-side code, database, APIs, etc."
+            ]
+        },
+        {
+            "position": "Full Stack Developer",
+            "company": "GraspIO",
+            "duration": "Aug 2017-March 2019",
+            "companyInfo": "IoT Product and Services based startup",
+            "location": "Bengaluru",
+            "details": [
+                "Lead the 3-member team responsible for developing iOS app. Supervised all co-ordination with Android team.",
+                "Handled all the Artificial Intelligence and Machine Learning related work at the company. Also held the responsibility of R\\&D related to possible future projects."
+            ]
+        },
+        {
+            "position": "Tech Lead and Co-Founder",
+            "company": "Invide Labs",
+            "duration": "June 2016-Aug 2017",
+            "companyInfo": "Automation and Services based startup",
+            "location": "Gurgaon",
+            "details": [
+                "Lead the development of multiple cross-platform Desktop apps that help Developers increase their productivity.",
+                "As a part of the core team, helped in formulation of both long-term and short-term strategies for the company."
+            ]
+        }
     ]
 }

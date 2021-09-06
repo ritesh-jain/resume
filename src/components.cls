@@ -23,6 +23,7 @@
 \RequirePackage{tikz}
 \RequirePackage[skins]{tcolorbox}
 \usepackage{paracol}
+\RequirePackage{dashrule}
 
 
 
@@ -87,3 +88,16 @@
     \small\makebox[0.5\linewidth][l]{\color{secondaryColor}\faGraduationCap\color{secondaryColor}~#1}\\
 }
 
+% Experience Components.
+
+\newcommand{\experienceInfo}[1]{%
+    \small\makebox[0px][l]{\color{secondaryColor}\faBriefcase\color{secondaryColor}~#1}
+}
+
+\newcommand{\experiencePlace}[1]{%
+    \hfill\small\makebox[0px][r]{\color{secondaryColor}\faMapMarker\color{secondaryColor}~#1}
+}
+
+\newcommand{\experienceDetails}[1]{%
+    \hfill\small\makebox[0px][r]{\color{secondaryColor}\faMapMarker\color{secondaryColor}~#1}
+}
