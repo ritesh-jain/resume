@@ -1,4 +1,70 @@
-\documentclass[12pt]{article}
+% !TEX encoding = UTF-8
+% !TEX program = Lualatex
+
+\input{./src/styles}
+
+% The luacode package lets you read data from a json file
+\usepackage{luacode}
+
+
 \begin{document}
- Hello world!
+
+    \begin{luacode}
+        require("lualibs.lua")
+        local dataFile = io.open('./src/data.json', 'r')
+        local dataString = dataFile:read('*a')
+        dataFile:close()
+        data =  utilities.json.tolua(dataString)
+    \end{luacode}
+
+    % Place the header component at the top.
+    \input{./src/sections/header}
+
+    % We divide the page into two columns.
+    % Left  - 25% of width - for Profile picture.
+    % Right - 75% of width - for Info.
+    % Middle column (0 width) is for padding.
+    \columnratio{0.25, 0, 0.75}
+
+    % Start a 3-column layout.
+    % Middle column is just for padding b/w left and right.
+    \begin{paracol}{3}
+
+        % ----------- Left side column --------------
+
+        % ----- Areas of Interest -----
+        \createTagsSection{interests}{data['interests']}
+
+        % ----- Technical Skills -----
+        \createTagsSection{tech. skills}{data['techSkills']}
+
+        % ----- Programming Languages -----
+        \createTagsSection{languages}{data['languages']}
+
+        % ----- Frameworks -----
+        \createTagsSection{frameworks}{data['frameworks']}
+
+        % ----- Web Technologies -----
+        \createTagsSection{web tech.}{data['webTech']}
+
+
+        %% Switch to the right column.
+        \switchcolumn
+        \switchcolumn
+
+
+        % ----------- Right side column --------------
+
+        % ----- About me -----
+        \input{./src/sections/about}
+
+        % ----- Educational qualifications -----
+        \input{./src/sections/education}
+
+        % ----- Professional experience -----
+        \input{./src/sections/experience}
+
+    \end{paracol}
+
+
 \end{document}
