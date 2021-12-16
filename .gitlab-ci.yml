@@ -1,27 +1,16 @@
 stages:
-  - setup
   - build
   - deploy
-
-setup:
-  image: alpine:latest
-  stage: setup
-  only:
-    - main
-  script:
-    - echo "Cleaning up old files..."
-    - rm -rf ./out
-    - mkdir out
-  artifacts:
-    paths:
-      - out/
 
 build:
   image: registry.gitlab.com/islandoftex/images/texlive:latest
   stage: build
   only:
-    - main
+    - cicd
   script:
+    - echo "Cleaning up old files..."
+    - rm -rf ./out
+    - mkdir out
     - echo "Building..."
     - lualatex -output-directory=./out/ ./src/main.tex
     - mkdir out/dist
@@ -31,10 +20,13 @@ build:
       - out/
 
 deploy:
-  image: alpine:latest
-  stage: deploy
-  only:
-    - main
-  script:
-    - apk update && apk add lftp
-    - lftp -c "set ftp:ssl-allow no; open -u $FTP_USERNAME,$FTP_PASSWORD $FTP_HOST; mirror -Rev out/dist/ $FTP_PATH --verbose --ignore-time --parallel=10 --exclude-glob .git* --exclude .git/"
+  image:
+    name: amazon/aws-cli
+    entrypoint: [ "" ]
+    stage: deploy
+    only:
+      - cicd
+    script:
+      - echo "Deploying..."
+      - aws s3 rm s3://$AWS_S3_BUCKET/resume/resume.pdf
+      - aws s3 cp out/dist/resume.pdf s3://$AWS_S3_BUCKET/resume/resume.pdf
