@@ -23,10 +23,10 @@ deploy:
   image:
     name: amazon/aws-cli
     entrypoint: [ "" ]
-    stage: deploy
-    only:
-      - cicd
-    script:
-      - echo "Deploying..."
-      - aws s3 rm s3://$AWS_S3_BUCKET/resume/resume.pdf
-      - aws s3 cp out/dist/resume.pdf s3://$AWS_S3_BUCKET/resume/resume.pdf
+  stage: deploy
+  only:
+    - cicd
+  script:
+    - echo "Deploying..."
+    - aws s3 rm s3://$AWS_S3_BUCKET/resume/resume.pdf
+    - aws s3 cp out/dist/resume.pdf s3://$AWS_S3_BUCKET/resume/resume.pdf
