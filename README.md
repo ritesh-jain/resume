@@ -44,7 +44,6 @@ To build the document, run the following commands:
 echo "Cleaning up old files..."
 rm -rf ./out
 mkdir out
-
 echo "Building..."
 lualatex -output-directory=./out/ ./src/main.tex
 mkdir out/dist
@@ -58,15 +57,15 @@ The generated document will be located at `/out/dist/resume.pdf`.
 This project implements CI/CD using [Gitlab Pipelines](https://docs.gitlab.com/ee/ci/pipelines/).
 
 All the relevant code can be found in `.gitlab-ci.yml` file in project root.
-Currently, it builds the projects and uses FTP to upload the generated PDF file to my own server at www.riteshjain.ml/resume.
+Currently, it builds the projects and uses AWS CLI with docker to upload the generated PDF file to my S3 bucket [Here](https://myresourcefiles.s3.ap-south-1.amazonaws.com/resume/resume.pdf).
 
 ## Links
 
-- Project homepage: https://www.riteshjain.ml/resume
+- Project homepage: https://www.riteshj.com/resume
 - Repository: https://gitlab.com/ritesh-jain/resume
 - Issue tracker: https://gitlab.com/ritesh-jain/resume/-/issues
 - Related projects:
-    - My personal website: https://www.riteshjain.ml
+    - My personal website: https://www.riteshj.com
 
 
 ## Licensing
