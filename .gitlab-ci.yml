@@ -6,7 +6,7 @@ build:
   image: registry.gitlab.com/islandoftex/images/texlive:latest
   stage: build
   only:
-    - cicd
+    - main
   script:
     - echo "Cleaning up old files..."
     - rm -rf ./out
@@ -25,7 +25,7 @@ deploy:
     entrypoint: [ "" ]
   stage: deploy
   only:
-    - cicd
+    - main
   script:
     - echo "Deploying..."
     - aws s3 rm s3://$AWS_S3_BUCKET/resume/resume.pdf
