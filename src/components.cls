@@ -35,29 +35,29 @@
     \bigskip
     \bigskip
     \ifstrequal{#1}{}{}{\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\input{#1}}}%
-    {\color{secondaryColor}\cvsectionfont\MakeUppercase{#2}}\\[-1ex]
+    {\color{primaryColorDark}\cvsectionfont\MakeUppercase{#2}}\\[-1ex]
     {\color{secondaryColor}\rule{\linewidth}{2pt}\par}\medskip
 }
 
 \newcommand{\listItemTitle}[1]{
-    {\large\color{secondaryColor}#1}
+    {\large\color{primaryColor}#1}
 }
 
 \newcommand{\listItemSubtitle}[1]{%
-    \large{\color{secondaryColor}|  #1}
+    \large{\color{textColor}|  #1}
 }
 
 \newcommand{\listItemDate}[1]{%
-    \hfill\small\makebox[0px][r]{\color{secondaryColor}\faCalendar\color{secondaryColor}~#1}\\
+    \hfill\small\makebox[0px][r]{\color{primaryColor}\faCalendar\color{textColor}~#1}\\
 }
 
 \newcommand{\tagButton}[1]{
     \vspace{0.15ex}
-    \tikz[baseline]\node[anchor=base,draw=secondaryColor,rounded corners,inner xsep=1ex,inner ysep=0.75ex,text height=1.5ex,text depth=.25ex]{#1};
+    \tikz[baseline]\node[anchor=base,draw=secondaryColor,rounded corners,inner xsep=1ex,inner ysep=0.75ex,text height=1.5ex,text depth=.25ex]{\textcolor{primaryColor}{#1}};
 }
 
 \newcommand{\divider}{
-    \textcolor{secondaryColorLight}{\hdashrule{\linewidth}{0.6pt}{0.5ex}}\medskip
+    \textcolor{secondaryColor}{\hdashrule{\linewidth}{0.6pt}{0.5ex}}\medskip
 }
 
 \newcommand{\createTagsSection}[2]{%
@@ -73,31 +73,27 @@
 % Header Components.
 
 \newcommand{\makeHeaderInfoTag}[2]{%
-    \mbox{\color{secondaryColor}~#1\color{primaryColorDark}#2}
+    \mbox{\color{primaryColor}~#1\color{textColor}#2}
     \hspace{2em}
 }
 
 \newcommand{\makeHeaderLinkTag}[3]{%
-    \mbox{\color{secondaryColor}~#1\href{#3#2}{\color{primaryColorDark}#2}}
+    \mbox{\color{primaryColor}~#1\href{#3#2}{\color{textColor}#2}}
     \hspace{2em}
 }
 
 % Education Components.
 
 \newcommand{\educationGrade}[1]{
-    \small\makebox[0.5\linewidth][l]{\color{secondaryColor}\faGraduationCap\color{secondaryColor}~#1}\\
+    \small\makebox[0.5\linewidth][l]{\color{primaryColor}\faGraduationCap\color{textColor}~#1}\\
 }
 
 % Experience Components.
 
 \newcommand{\experienceInfo}[1]{%
-    \small\makebox[0px][l]{\color{secondaryColor}\faBriefcase\color{secondaryColor}~#1}
+    \small\makebox[0px][l]{\color{primaryColor}\faBriefcase\color{textColor}~#1}
 }
 
 \newcommand{\experiencePlace}[1]{%
-    \hfill\small\makebox[0px][r]{\color{secondaryColor}\faMapMarker\color{secondaryColor}~#1}
-}
-
-\newcommand{\experienceDetails}[1]{%
-    \hfill\small\makebox[0px][r]{\color{secondaryColor}\faMapMarker\color{secondaryColor}~#1}
+    \hfill\small\makebox[0px][r]{\color{primaryColor}\faMapMarker\color{textColor}~#1}
 }

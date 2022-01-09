@@ -6,7 +6,7 @@
 
 % Define all the colors
 \colorlet{nameColor}{primaryColorDark}
-\colorlet{titleColor}{secondaryColorDark}
+\colorlet{titleColor}{primaryColor}
 \colorlet{profilePicBorderColor}{secondaryColor}
 
 
@@ -37,9 +37,7 @@
     \makeHeaderInfoTag{\faPhone*}{\luadirect{tex.sprint(data['personalData']['mobileNo'])}}
     \makeHeaderInfoTag{\faMapMarker*}{\luadirect{tex.sprint(data['personalData']['currentLocation'])}}
     \makeHeaderLinkTag{\faLinkedin}{\luadirect{tex.sprint(data['personalData']['linkedinID'])}}{https://linkedin.com/in/}
-    \makeHeaderLinkTag{\faGithub}{\luadirect{tex.sprint(data['personalData']['githubID'])}}{https://github.com/}
+    \makeHeaderLinkTag{\faGit}{\luadirect{tex.sprint(data['personalData']['gitlabID'])}}{https://gitlab.com/}
     \makeHeaderLinkTag{\faGlobe}{\luadirect{tex.sprint(data['personalData']['webSite'])}}{http://}
 
 \end{minipage}
-\bigskip
-\bigskip
