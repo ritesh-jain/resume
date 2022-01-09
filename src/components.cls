@@ -31,11 +31,11 @@
 
 % Common Components
 
-\newcommand{\sectionTitle}[2][]{%
+\newcommand{\sectionTitle}[2][]{
     \bigskip
     \bigskip
-    \ifstrequal{#1}{}{}{\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\input{#1}}}%
-    {\color{primaryColorDark}\cvsectionfont\MakeUppercase{#2}}\\[-1ex]
+    \ifstrequal{#1}{}{}{\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\input{#1}}}
+    {\color{primaryColorDark}\sectionHeaderStyle\MakeUppercase{#2}}\\[-1ex]
     {\color{secondaryColor}\rule{\linewidth}{2pt}\par}\medskip
 }
 
@@ -43,11 +43,11 @@
     {\large\color{primaryColor}#1}
 }
 
-\newcommand{\listItemSubtitle}[1]{%
+\newcommand{\listItemSubtitle}[1]{
     \large{\color{textColor}|  #1}
 }
 
-\newcommand{\listItemDate}[1]{%
+\newcommand{\listItemDate}[1]{
     \hfill\small\makebox[0px][r]{\color{primaryColor}\faCalendar\color{textColor}~#1}\\
 }
 
@@ -60,7 +60,7 @@
     \textcolor{secondaryColor}{\hdashrule{\linewidth}{0.6pt}{0.5ex}}\medskip
 }
 
-\newcommand{\createTagsSection}[2]{%
+\newcommand{\createTagsSection}[2]{
     \sectionTitle{#1}
 
     \directlua{
@@ -72,12 +72,12 @@
 
 % Header Components.
 
-\newcommand{\makeHeaderInfoTag}[2]{%
+\newcommand{\makeHeaderInfoTag}[2]{
     \mbox{\color{primaryColor}~#1\color{textColor}#2}
     \hspace{2em}
 }
 
-\newcommand{\makeHeaderLinkTag}[3]{%
+\newcommand{\makeHeaderLinkTag}[3]{
     \mbox{\color{primaryColor}~#1\href{#3#2}{\color{textColor}#2}}
     \hspace{2em}
 }
@@ -90,10 +90,10 @@
 
 % Experience Components.
 
-\newcommand{\experienceInfo}[1]{%
+\newcommand{\experienceInfo}[1]{
     \small\makebox[0px][l]{\color{primaryColor}\faBriefcase\color{textColor}~#1}
 }
 
-\newcommand{\experiencePlace}[1]{%
+\newcommand{\experiencePlace}[1]{
     \hfill\small\makebox[0px][r]{\color{primaryColor}\faMapMarker\color{textColor}~#1}
 }
