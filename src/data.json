@@ -7,16 +7,16 @@
         "mobileNo": "+91-8448138800",
         "currentLocation": "Noida, India",
         "linkedinID": "ritesh-jain",
-        "githubID": "PlaceHolder",
-        "webSite": "www.riteshjain.ml"
+        "gitlabID": "ritesh-jain",
+        "webSite": "www.riteshj.com"
     },
 
     "interests": [
         "Web Development",
+        "AI/ML",
+        "IoT",
         "DevOps",
         "Automation",
-        "IoT",
-        "AI/ML",
         "Firmware",
         "Embedded Systems"
     ],
@@ -62,11 +62,8 @@
         "CSS",
         "SASS",
         "LESS",
-        "JSON",
-        "XML",
-        "REST",
-        "PWAs",
-        "SPA"
+        "Responsive UI",
+        "REST API"
     ],
 
     "aboutMe": "Motivated full-stack software developer with 5+ years of experience. Proficient at managing all stages of the software development life-cycle.",
