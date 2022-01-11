@@ -114,3 +114,9 @@
     \end{minipage}
     \medskip
 }
+
+% Project Components.
+
+\newcommand{\projectStack}[1]{
+    \small\makebox[0.5\linewidth][l]{\color{primaryColor}\faInfoCircle\color{primaryColor}\textbf{\textit{~#1}}}
+}

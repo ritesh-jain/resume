@@ -83,8 +83,21 @@
     % Middle column is just for padding b/w left and right.
     \begin{paracol}{3}
 
+        % ----------- Left side column --------------
+
         % ----- Achievements -----
         \input{./src/sections/achievements}
+
+
+        %% Switch to the right column.
+        \switchcolumn
+        \switchcolumn
+
+
+        % ----------- Right side column --------------
+
+        % ----- Projects -----
+        \input{./src/sections/projects}
 
     \end{paracol}
 
