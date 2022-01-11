@@ -25,6 +25,8 @@
 \usepackage{paracol}
 \RequirePackage{dashrule}
 \RequirePackage{multirow,tabularx}
+\RequirePackage[inline]{enumitem}
+\setlist{leftmargin=*,labelsep=0.5em,nosep,itemsep=0.25\baselineskip,after=\vspace{0.25\baselineskip}}
 
 
 
@@ -37,7 +39,7 @@
     \bigskip
     \ifstrequal{#1}{}{}{\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\input{#1}}}
     {\color{primaryColorDark}\sectionHeaderStyle\MakeUppercase{#2}}\\[-1ex]
-    {\color{secondaryColor}\rule{1.1\linewidth}{2pt}\par}\medskip
+    {\color{secondaryColor}\rule{\linewidth}{2pt}\par}\medskip
 }
 
 \newcommand{\listItemTitle}[1]{
