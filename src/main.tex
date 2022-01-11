@@ -71,4 +71,34 @@
     \end{paracol}
 
 
+    \pagebreak
+
+    % We again divide the page into two columns.
+    % Left column - 25% of width
+    % Right column - 75% of width
+    % Middle column (0 width) is for padding.
+    \columnratio{0.25, 0, 0.75}
+
+    % Start a 3-column layout.
+    % Middle column is just for padding b/w left and right.
+    \begin{paracol}{3}
+
+        % ----------- Left side column --------------
+
+        % ----- Achievements -----
+        \input{./src/sections/achievements}
+
+
+        %% Switch to the right column.
+        \switchcolumn
+        \switchcolumn
+
+
+        % ----------- Right side column --------------
+
+        % ----- Projects -----
+        \input{./src/sections/projects}
+
+    \end{paracol}
+
 \end{document}

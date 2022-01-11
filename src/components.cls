@@ -24,6 +24,9 @@
 \RequirePackage[skins]{tcolorbox}
 \usepackage{paracol}
 \RequirePackage{dashrule}
+\RequirePackage{multirow,tabularx}
+\RequirePackage[inline]{enumitem}
+\setlist{leftmargin=*,labelsep=0.5em,nosep,itemsep=0.25\baselineskip,after=\vspace{0.25\baselineskip}}
 
 
 
@@ -96,4 +99,26 @@
 
 \newcommand{\experiencePlace}[1]{
     \hfill\small\makebox[0px][r]{\color{primaryColor}\faMapMarker\color{textColor}~#1}
+}
+
+% Achievements Components.
+
+\newcommand{\achievementTitle}[1]{
+    \begin{tabularx}{1.2\linewidth}{@{}m{2em} @{\hspace{1ex}} >{\raggedright\arraybackslash}X@{}}
+        \multirow{2}{*}{\Large\color{primaryColor}{\faTrophy}} & \multirow{2}{\linewidth}{\bfseries\textcolor{primaryColor}{#1}}\\
+    \end{tabularx}
+    \smallskip
+}
+
+\newcommand{\achievementInfo}[1]{
+    \begin{minipage}{1.2\linewidth}
+        \normalsize\color{textColor}#1
+    \end{minipage}
+    \medskip
+}
+
+% Project Components.
+
+\newcommand{\projectStack}[1]{
+    \small\makebox[0.5\linewidth][l]{\color{primaryColor}\faInfoCircle\color{primaryColor}\textbf{\textit{~#1}}}
 }

@@ -122,5 +122,106 @@
                 "As a part of the core team, helped in formulation of both long-term and short-term strategies for the company."
             ]
         }
+    ],
+
+    "achievements": [
+        {
+            "title": "IIT-JEE all India rank 3592",
+            "description": "Ranked in the top 1\\% of about 400 Thousand students who appeared in JEE 2008."
+        },
+        {
+            "title": "Senior Math Olympiad (Delhi) 2004",
+            "description": "Secured 36 rank in state (organized by Indian Mathematical Olympiad Foundation)."
+        },
+        {
+            "title": "IAFS 2004",
+            "description": "Secured 100 percentile in my school and 99 percentile in India (organized by University of New South Wales)."
+        },
+        {
+            "title": "Science Olympiad (Delhi) 2004",
+            "description": "Secured 2nd rank in state in Science Olympiad (Delhi) 2004."
+        }
+    ],
+
+    "projects": [
+        {
+            "name": "RummyCulture",
+            "organization": "Gameskraft",
+            "date": "2020-21",
+            "techStack": "Typescript, jQuery, Vue.js, Express, MongoDB, redis, AWS",
+            "details": [
+                "Maintained cross-platform gaming app with lakhs of active users. Handled frontend, server, APIs, DB queries, etc.",
+                "App holds the Guinness world record for 'Largest online rummy tournament' with 109,000 participants",
+                "Spearheaded the frontend codebase migration from jQuery to Vue.js"
+            ],
+            "link": "https://www.rummyculture.com/"
+        },
+        {
+            "name": "Ujala Care",
+            "organization": "Amar Ujala",
+            "date": "2019",
+            "techStack": "Typescript, Angular 7, Ionic 4, D3.js, MongoDB, Express, BLE",
+            "details": [
+                "Created cross-platform mobile app from scratch to monitor various bio-medical parameters for critical patients.",
+                "Wrote the server-side code to sync and store the data using Node.js, Express, MongoDB, etc.",
+                "Implemented Machine learning Algorithms to give advance warning of various medical issues based on that data."
+            ],
+            "link": ""
+        },
+        {
+            "name": "AdUrCup SaaS Platform",
+            "organization": "AdUrCup",
+            "date": "2019",
+            "techStack": "JavaScript, HTML, CSS, Node.js, AngularJS, Web sockets",
+            "details": [
+                "Maintained and handled bug-fixes for a SaaS type web app that was already serving many clients.",
+                "Added new features based on requests from old and new clients. Expanded the app with new features like real time Desktop notifications, Database optimization, etc."
+            ],
+            "link": "https://www.adurcup.com/"
+        },
+        {
+            "name": "Mi Band 3 Library",
+            "organization": "GraspIO",
+            "date": "2018-19",
+            "techStack": "Typescript, JavaScript, Node.js, Ionic 3, Cordova",
+            "details": [
+                "Wrote a Cordova Library that enables the use of Xiaomi Mi Band 3 without Xiaomi's closed source Mi Fit application.",
+                "Reverse engineered the communication protocol of device and created a Cordova compatible plugin to control it."
+            ],
+            "link": "https://play.google.com/store/apps/details?id=com.sensai.sevensugar.patient"
+        },
+        {
+            "name": "GraspIO Studio App",
+            "organization": "GraspIO",
+            "date": "2017-18",
+            "techStack": "JavaScript, Swift, HTML, CSS(LESS), XCode, Angular5, Vue.js, REST",
+            "details": [
+                "Developed a cross-platform mobile app for Android and iOS with a complex and heavy UI and server-side APIs.",
+                "Served as the Team Leader of iOS team. Ensured proper coordination among team members and with other teams."
+            ],
+            "link": "https://apps.apple.com/us/app/graspio-studio/id1317755288"
+        },
+        {
+            "name": "User Activity Classification",
+            "organization": "Invide Labs",
+            "date": "2017",
+            "techStack": "Python, TensorFlow, Keras, NumPy",
+            "details": [
+                "Wrote an AI based NLP program that categorizes activities into various classes (Productive, Unproductive, etc.).",
+                "It uses Deep Learning to improve its understanding of user behavior and provide useful analytics on the same."
+            ],
+            "link": "https://flow.invidelabs.com/team/intro"
+        },
+        {
+            "name": "Flow (Time-Tracking software)",
+            "organization": "Invide Labs",
+            "date": "2016",
+            "techStack": "JAVA, Spring, JDBC, JavaScript, Node.js, Electron",
+            "details": [
+                "Worked on a native desktop software to keep track of the foreground activities on computer and display the data in an intuitive interface.",
+                "Implemented a fully functional chat client inside the software with features such as file sharing, chat groups, etc."
+            ],
+            "link": "https://flow.invidelabs.com/"
+        }
     ]
 }
