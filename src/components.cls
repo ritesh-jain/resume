@@ -24,6 +24,7 @@
 \RequirePackage[skins]{tcolorbox}
 \usepackage{paracol}
 \RequirePackage{dashrule}
+\RequirePackage{multirow,tabularx}
 
 
 
@@ -36,7 +37,7 @@
     \bigskip
     \ifstrequal{#1}{}{}{\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\input{#1}}}
     {\color{primaryColorDark}\sectionHeaderStyle\MakeUppercase{#2}}\\[-1ex]
-    {\color{secondaryColor}\rule{\linewidth}{2pt}\par}\medskip
+    {\color{secondaryColor}\rule{1.1\linewidth}{2pt}\par}\medskip
 }
 
 \newcommand{\listItemTitle}[1]{
@@ -96,4 +97,20 @@
 
 \newcommand{\experiencePlace}[1]{
     \hfill\small\makebox[0px][r]{\color{primaryColor}\faMapMarker\color{textColor}~#1}
+}
+
+% Achievements Components.
+
+\newcommand{\achievementTitle}[1]{
+    \begin{tabularx}{1.2\linewidth}{@{}m{2em} @{\hspace{1ex}} >{\raggedright\arraybackslash}X@{}}
+        \multirow{2}{*}{\Large\color{primaryColor}{\faTrophy}} & \multirow{2}{\linewidth}{\bfseries\textcolor{primaryColor}{#1}}\\
+    \end{tabularx}
+    \smallskip
+}
+
+\newcommand{\achievementInfo}[1]{
+    \begin{minipage}{1.2\linewidth}
+        \normalsize\color{textColor}#1
+    \end{minipage}
+    \medskip
 }

@@ -122,5 +122,24 @@
                 "As a part of the core team, helped in formulation of both long-term and short-term strategies for the company."
             ]
         }
+    ],
+
+    "achievements": [
+        {
+            "title": "IIT-JEE all India rank 3592",
+            "description": "Ranked in the top 1\\% of about 400 Thousand students who appeared in JEE 2008."
+        },
+        {
+            "title": "Senior Math Olympiad (Delhi) 2004",
+            "description": "Secured 36 rank in state (organized by Indian Mathematical Olympiad Foundation)."
+        },
+        {
+            "title": "IAFS 2004",
+            "description": "Secured 100 percentile in my school and 99 percentile in India (organized by University of New South Wales)."
+        },
+        {
+            "title": "Science Olympiad (Delhi) 2004",
+            "description": "Secured 2nd rank in state in Science Olympiad (Delhi) 2004."
+        }
     ]
 }
