@@ -114,12 +114,23 @@
         {
             "position": "Tech Lead and Co-Founder",
             "company": "Invide Labs",
-            "duration": "June 2016-Aug 2017",
+            "duration": "Aug 2016-Aug 2017",
             "companyInfo": "Automation and Services based startup",
             "location": "Gurgaon",
             "details": [
                 "Lead the development of multiple cross-platform Desktop apps that help Developers increase their productivity.",
                 "As a part of the core team, helped in formulation of both long-term and short-term strategies for the company."
+            ]
+        },
+        {
+            "position": "Co-Founder, CTO",
+            "company": "NCRTiffin",
+            "duration": "Jan 2016–Aug 2016",
+            "companyInfo": "Food delivery based startup",
+            "location": "New Delhi",
+            "details": [
+                "Was the only technical member in a very small, early stage startup. Took over a wide range of roles as per need.",
+                "Handled the development of website and apps. Also managed all the other technical workloads."
             ]
         }
     ],
@@ -200,6 +211,18 @@
                 "Served as the Team Leader of iOS team. Ensured proper coordination among team members and with other teams."
             ],
             "link": "https://apps.apple.com/us/app/graspio-studio/id1317755288"
+        },
+        {
+            "name": "GraspIO Website",
+            "organization": "GraspIO",
+            "date": "2017-18",
+            "techStack": "JavaScript, HTML, CSS(LESS), jQuery, Bootstrap, Express, AWS",
+            "details": [
+                "Developed the website with rich UI elements and responsive design.",
+                "Implemented various optimizations to enhance site performance and load times.",
+                "Handled responsibility for maintenance and updating of the project."
+            ],
+            "link": "https://www.grasp.io/"
         },
         {
             "name": "User Activity Classification",
