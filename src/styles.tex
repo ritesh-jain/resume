@@ -2,8 +2,8 @@
 
 
 % Setting the basic page layout
-\documentclass[10pt,a4paper,ragged2e,withhyper]{src/components}
-\geometry{left=1.2cm,right=1.2cm,top=1cm,bottom=1cm,columnsep=0.75cm}
+\documentclass[10pt,a4paper,ragged2e,withhyper,british]{src/components}
+\geometry{left=1.2cm,right=1.2cm,top=1cm,bottom=1.5cm,columnsep=0.75cm}
 
 %% Setting Fonts
 \usepackage[rm]{roboto}
@@ -20,7 +20,7 @@
 
 
 \AtBeginDocument{
-    \pagestyle{empty}
+    \pagestyle{fancy}
     \pagecolor{pageColor}
     \color{primaryColor}
     \raggedright
