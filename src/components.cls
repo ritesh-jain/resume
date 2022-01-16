@@ -13,6 +13,7 @@
 
 % ----- Imports and Dependencies ----- %
 
+\RequirePackage{luacode}
 \LoadClass{article}
 \RequirePackage[margin=2cm]{geometry}
 \RequirePackage[fixed]{fontawesome5}
@@ -22,15 +23,25 @@
 \RequirePackage{xcolor}
 \RequirePackage{tikz}
 \RequirePackage[skins]{tcolorbox}
-\usepackage{paracol}
+\RequirePackage{paracol}
 \RequirePackage{dashrule}
 \RequirePackage{multirow,tabularx}
 \RequirePackage[inline]{enumitem}
 \setlist{leftmargin=*,labelsep=0.5em,nosep,itemsep=0.25\baselineskip,after=\vspace{0.25\baselineskip}}
+\RequirePackage{datetime2}
+\RequirePackage{fancyhdr}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
 
 
 
 % ----- Components ----- %
+
+% ----- Footer ----- %
+\DTMsavenow{currentDate}
+\lfoot{Last updated on {\DTMfetchday{currentDate}} {\DTMenglishmonthname{\DTMfetchmonth{currentDate}}}, {\DTMfetchyear{currentDate}}}
+\cfoot{}
+\rfoot{\textcolor{primaryColor}{\href{https://gitlab.com/ritesh-jain/resume/}{Made with \LaTeX}}}
 
 % Common Components
 
