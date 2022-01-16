@@ -66,7 +66,7 @@
         "REST API"
     ],
 
-    "aboutMe": "Motivated full-stack software developer with 5+ years of experience. Proficient at managing all stages of the software development life-cycle.",
+    "aboutMe": "Motivated full-stack software developer with 6 years of experience. Proficient at managing all stages of the software development life-cycle.",
 
     "education": [
         {
@@ -136,6 +136,10 @@
     ],
 
     "achievements": [
+        {
+            "title": "INSPIRE scholarship 2008",
+            "description": "Recipient of INSPIRE scholarship from department of Science and Technology, India in 2008."
+        },
         {
             "title": "IIT-JEE all India rank 3592",
             "description": "Ranked in the top 1\\% of about 400 Thousand students who appeared in JEE 2008."
