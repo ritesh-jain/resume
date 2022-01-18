@@ -15,12 +15,12 @@
 % Right - 75% of width - for Info.
 
 % Left Part
-\begin{minipage}{0.25\textwidth}
+\begin{minipage}{0.3\textwidth}
     \tikz\filldraw[color=profilePicBorderColor, fill overzoom image={\luadirect{tex.sprint(data['personalData']['profilePic'])}}, ultra thick](-1,0) circle[radius=2];
 \end{minipage}
 %
 % Right Part
-\begin{minipage}{0.75\textwidth}
+\begin{minipage}{0.7\textwidth}
 
 %    Name
     \hspace{0.5em}
@@ -33,11 +33,24 @@
     \medskip
 
 %    Tags
-    \makeHeaderLinkTag{\faAt}{\luadirect{tex.sprint(data['personalData']['emailID'])}}{mailto:}
-    \makeHeaderInfoTag{\faPhone*}{\luadirect{tex.sprint(data['personalData']['mobileNo'])}}
-    \makeHeaderInfoTag{\faMapMarker*}{\luadirect{tex.sprint(data['personalData']['currentLocation'])}}
-    \makeHeaderLinkTag{\faLinkedin}{\luadirect{tex.sprint(data['personalData']['linkedinID'])}}{https://linkedin.com/in/}
-    \makeHeaderLinkTag{\faGit}{\luadirect{tex.sprint(data['personalData']['gitlabID'])}}{https://gitlab.com/}
-    \makeHeaderLinkTag{\faGlobe}{\luadirect{tex.sprint(data['personalData']['webSite'])}}{http://}
+    \smallskip
+    \begin{tabularx}{\linewidth}{ X X X }
+        \makeHeaderLinkTag{\faAt}{\luadirect{tex.sprint(data['personalData']['emailID'])}}{mailto:}
+        &
+        \makeHeaderInfoTag{\faPhone*}{\luadirect{tex.sprint(data['personalData']['mobileNo'])}}
+        &
+        \makeHeaderInfoTag{\faMapMarker*}{\luadirect{tex.sprint(data['personalData']['currentLocation'])}}
+        \\
+        \smallskip
+        \makeHeaderLinkTag{\faLinkedin}{\luadirect{tex.sprint(data['personalData']['linkedinID'])}}{https://linkedin.com/in/}
+        &
+        \smallskip
+        \makeHeaderLinkTag{\faGit}{\luadirect{tex.sprint(data['personalData']['gitlabID'])}}{https://gitlab.com/}
+        &
+        \smallskip
+        \makeHeaderLinkTag{\faGlobe}{\luadirect{tex.sprint(data['personalData']['webSite'])}}{http://}
+        \\
+    \end{tabularx}
+
 
 \end{minipage}
