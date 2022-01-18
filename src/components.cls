@@ -88,12 +88,10 @@
 
 \newcommand{\makeHeaderInfoTag}[2]{
     \mbox{\color{primaryColor}~#1\color{textColor}#2}
-    \hspace{2em}
 }
 
 \newcommand{\makeHeaderLinkTag}[3]{
     \mbox{\color{primaryColor}~#1\href{#3#2}{\color{textColor}#2}}
-    \hspace{2em}
 }
 
 % Education Components.
