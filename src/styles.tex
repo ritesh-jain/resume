@@ -10,6 +10,8 @@
 \usepackage[defaultsans]{lato}
 \renewcommand{\familydefault}{\sfdefault}
 \newcommand{\sectionHeaderStyle}{\LARGE\rmfamily\bfseries}
+\newcommand{\nameFont}{\Huge\rmfamily\bfseries}
+\newcommand{\titleFont}{\large\bfseries}
 
 %% Setting Colors
 \definecolor{primaryColor}{HTML}{0039AC}
@@ -24,4 +26,7 @@
     \pagecolor{pageColor}
     \color{primaryColor}
     \raggedright
+    \tolerance=500
+    \hyphenpenalty=501
+    \exhyphenpenalty=100
 }

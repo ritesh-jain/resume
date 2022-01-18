@@ -1,14 +1,5 @@
 % ----- HEADER -----
 
-% Define all the fonts
-\newcommand{\nameFont}{\Huge\rmfamily\bfseries}
-\newcommand{\titleFont}{\large\bfseries}
-
-% Define all the colors
-\colorlet{nameColor}{primaryColorDark}
-\colorlet{titleColor}{primaryColor}
-\colorlet{profilePicBorderColor}{secondaryColor}
-
 
 % We divide the header into two parts.
 % Left  - 25% of width - for Profile picture.
@@ -16,7 +7,7 @@
 
 % Left Part
 \begin{minipage}{0.3\textwidth}
-    \tikz\filldraw[color=profilePicBorderColor, fill overzoom image={\luadirect{tex.sprint(data['personalData']['profilePic'])}}, ultra thick](-1,0) circle[radius=2];
+    \tikz\filldraw[color=secondaryColor, fill overzoom image={\luadirect{tex.sprint(data['personalData']['profilePic'])}}, ultra thick](-1,0) circle[radius=2];
 \end{minipage}
 %
 % Right Part
@@ -24,12 +15,12 @@
 
 %    Name
     \hspace{0.5em}
-    {\nameFont\color{nameColor}\MakeUppercase{\luadirect{tex.sprint(data['personalData']['fullName'])}}\par}
+    {\nameFont\color{primaryColorDark}\MakeUppercase{\luadirect{tex.sprint(data['personalData']['fullName'])}}\par}
     \medskip
 
 %    Job-profile title
     \hspace{0.5em}
-    {\titleFont\color{titleColor}\luadirect{tex.sprint(data['personalData']['jobTitle'])}\par}
+    {\titleFont\color{primaryColor}\luadirect{tex.sprint(data['personalData']['jobTitle'])}\par}
     \medskip
 
 %    Tags
