@@ -1,7 +1,7 @@
 {
     "personalData": {
         "fullName": "Ritesh Jain",
-        "jobTitle": "Fullstack Developer",
+        "jobTitle": "Fullstack Developer / Tech. Lead",
         "profilePic": "./src/res/profile_pic",
         "emailID": "riteshjain@mail.com",
         "mobileNo": "+91-8448138800",
@@ -12,24 +12,25 @@
     },
 
     "interests": [
-        "Web Development",
-        "AI/ML",
-        "IoT",
+        "Web Dev.",
         "DevOps",
+        "AI/ML",
         "Automation",
-        "Firmware",
+        "IoT",
         "Embedded Systems"
     ],
 
     "techSkills": [
-        "Cross-Platform ",
-        "GIT",
+        "Cross-Platform Apps",
+        "Responsive UI",
+        "REST API",
         "Unit Testing",
         "SQL",
         "NoSqL",
         "AWS",
         "CI/CD",
-        "Docker"
+        "Docker",
+        "GIT"
     ],
 
     "languages": [
@@ -38,7 +39,7 @@
         "Java",
         "Python",
         "PHP",
-        "Shell Script (bash)",
+        "Shell Script",
         "LaTeX"
     ],
 
@@ -50,23 +51,22 @@
         "NestJS",
         "Express",
         "Ionic",
-        "jQuery",
         "Electron",
+        "JavaFX",
+        "Spring",
         "TensorFlow",
-        "Keras",
-        "JavaFX"
+        "Keras"
     ],
 
-    "webTech": [
-        "HTML",
-        "CSS",
+    "libraries": [
         "SASS",
         "LESS",
-        "Responsive UI",
-        "REST API"
+        "jQuery",
+        "Bootstrap",
+        "Tailwind"
     ],
 
-    "aboutMe": "Motivated full-stack software developer with 6 years of experience. Proficient at managing all stages of the software development life-cycle.",
+    "aboutMe": "Motivated full-stack software developer with 6+ years of professional experience. Proficient at managing all stages of the software development life-cycle and mentoring team",
 
     "education": [
         {
@@ -79,9 +79,20 @@
 
     "experience": [
         {
+            "company": "ORMAE",
             "position": "Senior Software Developer",
+            "duration": "Feb 2022 - Present",
+            "companyInfo": "Industry leading Optimization and Data Science solutions provider",
+            "location": "Bengaluru",
+            "details": [
+                "Worked on a project for Fortune 500 client.",
+                "Optimized backend architecture to improve scalability and handle high volume data. Implemented new APIs to improve performance."
+            ]
+        },
+        {
             "company": "Gameskraft",
-            "duration": "March 2020 - Present",
+            "position": "Senior Software Developer",
+            "duration": "March 2020 - Feb 2022",
             "companyInfo": "India’s fastest-growing online gaming company",
             "location": "Bengaluru",
             "details": [
@@ -90,8 +101,8 @@
             ]
         },
         {
-            "position": "Software Developer",
             "company": "Amar Ujala",
+            "position": "Software Developer",
             "duration": "June 2019 - Feb 2020",
             "companyInfo": "Media and Publication company",
             "location": "Noida",
@@ -112,25 +123,13 @@
             ]
         },
         {
-            "position": "Tech Lead and Co-Founder",
             "company": "Invide Labs",
+            "position": "Tech Lead and Co-Founder",
             "duration": "Aug 2016-Aug 2017",
             "companyInfo": "Automation and Services based startup",
             "location": "Gurgaon",
             "details": [
-                "Lead the development of multiple cross-platform Desktop apps that help Developers increase their productivity.",
-                "As a part of the core team, helped in formulation of both long-term and short-term strategies for the company."
-            ]
-        },
-        {
-            "position": "Co-Founder, CTO",
-            "company": "NCRTiffin",
-            "duration": "Jan 2016–Aug 2016",
-            "companyInfo": "Food delivery based startup",
-            "location": "New Delhi",
-            "details": [
-                "Was the only technical member in a very small, early stage startup. Took over a wide range of roles as per need.",
-                "Handled the development of website and apps. Also managed all the other technical workloads."
+                "Lead the development of multiple cross-platform Desktop apps that help Developers increase their productivity."
             ]
         }
     ],
