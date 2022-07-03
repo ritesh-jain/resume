@@ -17,16 +17,29 @@
     \input{./src/sections/header}
 
     % We divide the page into two columns.
-    % Left column - 25% of width
-    % Right column - 75% of width
+    % Left column - 30% of width
+    % Right column - 70% of width
     % Middle column (0 width) is for padding.
-    \columnratio{0.25, 0, 0.75}
+    \columnratio{0.3, 0, 0.70}
 
     % Start a 3-column layout.
     % Middle column is just for padding b/w left and right.
     \begin{paracol}{3}
 
-        % ----------- Left side column --------------
+        \vspace{-12pt}
+        \begin{tcolorbox}[
+            size=fbox,
+            sharp corners,
+            enhanced,
+            spread downwards,
+            interior style={secondaryColor},
+            left=15pt,
+            right=10pt,
+            bottom=0pt,
+            top=-10pt,
+        ]
+
+            % ----------- Left side column --------------
 
         % ----- Areas of Interest -----
         \createTagsSection{interests}{data['interests']}
@@ -41,9 +54,9 @@
         \createTagsSection{frameworks}{data['frameworks']}
 
         % ----- Web Technologies -----
-        \createTagsSection{web tech.}{data['webTech']}
+        \createTagsSection{Libraries}{data['libraries']}
 
-
+        \end{tcolorbox}
         %% Switch to the right column.
         \switchcolumn
         \switchcolumn
@@ -51,14 +64,29 @@
 
         % ----------- Right side column --------------
 
-        % ----- About me -----
-        \input{./src/sections/about}
+        \vspace{-12pt}
+        \begin{tcolorbox}[
+            size=fbox,
+            sharp corners,
+            enhanced,
+            spread downwards,
+            interior style={tertiaryColor},
+            left=15pt,
+            right=10pt,
+            bottom=0pt,
+            top=-10pt,
+        ]
 
-        % ----- Educational qualifications -----
-        \input{./src/sections/education}
+            % ----- About me -----
+            \input{./src/sections/about}
 
-        % ----- Professional experience -----
-        \input{./src/sections/experience}
+            % ----- Educational qualifications -----
+            \input{./src/sections/education}
+
+            % ----- Professional experience -----
+            \input{./src/sections/experience}
+
+        \end{tcolorbox}
 
     \end{paracol}
 
@@ -66,10 +94,10 @@
     \pagebreak
 
     % We again divide the page into two columns.
-    % Left column - 25% of width
-    % Right column - 75% of width
+    % Left column - 30% of width
+    % Right column - 70% of width
     % Middle column (0 width) is for padding.
-    \columnratio{0.25, 0, 0.75}
+    \columnratio{0.3, 0, 0.70}
 
     % Start a 3-column layout.
     % Middle column is just for padding b/w left and right.
@@ -77,8 +105,23 @@
 
         % ----------- Left side column --------------
 
-        % ----- Achievements -----
-        \input{./src/sections/achievements}
+        \vspace{-12pt}
+        \begin{tcolorbox}[
+            size=fbox,
+            sharp corners,
+            enhanced,
+            spread downwards,
+            interior style={secondaryColor},
+            left=15pt,
+            right=10pt,
+            bottom=0pt,
+            top=0pt,
+        ]
+
+            % ----- Achievements -----
+            \input{./src/sections/achievements}
+        
+        \end{tcolorbox}
 
 
         %% Switch to the right column.
@@ -88,8 +131,23 @@
 
         % ----------- Right side column --------------
 
-        % ----- Projects -----
-        \input{./src/sections/projects}
+        \vspace{-12pt}
+        \begin{tcolorbox}[
+            size=fbox,
+            sharp corners,
+            enhanced,
+            spread downwards,
+            interior style={tertiaryColor},
+            left=15pt,
+            right=10pt,
+            bottom=0pt,
+            top=0pt,
+        ]
+            
+            % ----- Projects -----
+            \input{./src/sections/projects}
+
+        \end{tcolorbox}
 
     \end{paracol}
 

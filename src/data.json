@@ -57,13 +57,12 @@
         "JavaFX"
     ],
 
-    "webTech": [
-        "HTML",
-        "CSS",
+    "libraries": [
         "SASS",
         "LESS",
-        "Responsive UI",
-        "REST API"
+        "jQuery",
+        "Bootstrap",
+        "Tailwind"
     ],
 
     "aboutMe": "Motivated full-stack software developer with 6 years of experience. Proficient at managing all stages of the software development life-cycle.",

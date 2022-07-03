@@ -22,7 +22,7 @@
 \hypersetup{hidelinks}
 \RequirePackage{xcolor}
 \RequirePackage{tikz}
-\RequirePackage[skins]{tcolorbox}
+\RequirePackage[skins,breakable]{tcolorbox}
 \RequirePackage{paracol}
 \RequirePackage{dashrule}
 \RequirePackage{multirow,tabularx}
@@ -49,7 +49,7 @@
     \bigskip
     \bigskip
     \ifstrequal{#1}{}{}{\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\input{#1}}}
-    {\color{primaryColorDark}\sectionHeaderStyle\MakeUppercase{#2}}\\[-1ex]
+    {\color{primaryColorTextDark}\sectionHeaderStyle\MakeUppercase{#2}}\\[-1ex]
     {\color{secondaryColor}\rule{\linewidth}{2pt}\par}\medskip
 }
 
@@ -58,11 +58,11 @@
 }
 
 \newcommand{\listItemSubtitle}[1]{
-    \large{\color{textColor}|  #1}
+    \large{\color{tertiaryColorText}|  #1}
 }
 
 \newcommand{\listItemDate}[1]{
-    \hfill\small\makebox[0px][r]{\color{primaryColor}\faCalendar\color{textColor}~#1}\\
+    \hfill\small\makebox[0px][r]{\color{primaryColor}\faCalendar\color{tertiaryColorText}~#1}\\
 }
 
 \newcommand{\tagButton}[1]{
@@ -87,27 +87,27 @@
 % Header Components.
 
 \newcommand{\makeHeaderInfoTag}[2]{
-    \mbox{\color{primaryColor}~#1\color{textColor}#2}
+    \mbox{\color{primaryColor}~#1\color{tertiaryColorText}#2}
 }
 
 \newcommand{\makeHeaderLinkTag}[3]{
-    \mbox{\color{primaryColor}~#1\href{#3#2}{\color{textColor}#2}}
+    \mbox{\color{primaryColor}~#1\href{#3#2}{\color{tertiaryColorText}#2}}
 }
 
 % Education Components.
 
 \newcommand{\educationGrade}[1]{
-    \small\makebox[0.5\linewidth][l]{\color{primaryColor}\faGraduationCap\color{textColor}~#1}\\
+    \small\makebox[0.5\linewidth][l]{\color{primaryColor}\faGraduationCap\color{tertiaryColorText}~#1}\\
 }
 
 % Experience Components.
 
 \newcommand{\experienceInfo}[1]{
-    \small\makebox[0px][l]{\color{primaryColor}\faBriefcase\color{textColor}~#1}
+    \small\makebox[0px][l]{\color{primaryColor}\faBriefcase\color{tertiaryColorText}~#1}
 }
 
 \newcommand{\experiencePlace}[1]{
-    \hfill\small\makebox[0px][r]{\color{primaryColor}\faMapMarker\color{textColor}~#1}
+    \hfill\small\makebox[0px][r]{\color{primaryColor}\faMapMarker\color{tertiaryColorText}~#1}
 }
 
 % Achievements Components.
@@ -121,7 +121,7 @@
 
 \newcommand{\achievementInfo}[1]{
     \begin{minipage}{1.2\linewidth}
-        \normalsize\color{textColor}#1
+        \normalsize\color{tertiaryColorText}#1
     \end{minipage}
     \medskip
 }
