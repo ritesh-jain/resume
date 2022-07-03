@@ -12,12 +12,12 @@
     },
 
     "interests": [
-        "Web Dev.",
+        "Software",
         "DevOps",
         "AI/ML",
+        "Blockchain",
         "Automation",
-        "IoT",
-        "Embedded Systems"
+        "IoT"
     ],
 
     "techSkills": [
@@ -48,8 +48,8 @@
         "Angular",
         "React",
         "Vue.js",
-        "NestJS",
         "Express",
+        "NestJS",
         "Ionic",
         "Electron",
         "JavaFX",
@@ -65,7 +65,7 @@
         "Tailwind"
     ],
 
-    "aboutMe": "Motivated full-stack software developer with 6+ years of professional experience. Proficient at managing all stages of the software development life-cycle and mentoring team",
+    "aboutMe": "Software engineer with 6+ years experience in commercial application development. Proficient at managing all stages of the software development life-cycle. In previous roles, I have experience of leading and mentoring teams of various sizes.",
 
     "education": [
         {
@@ -84,8 +84,8 @@
             "companyInfo": "Industry leading Optimization and Data Science solutions provider",
             "location": "Bengaluru",
             "details": [
-                "Worked on a project for Fortune 500 client.",
-                "Optimized backend architecture to improve scalability and handle high volume data. Implemented new APIs to improve performance."
+                "Worked on a big-data project for a Fortune 500 client.",
+                "Headed the optimization of backend service to improve data handling by 300\\%."
             ]
         },
         {
@@ -96,7 +96,7 @@
             "location": "Bengaluru",
             "details": [
                 "Handled development and maintenance responsibility of Payments page.",
-                "Integrated various payment gateways. Implemented UPI Intent based payment mode from scratch."
+                "Integrated new payment gateways from scratch, which now account for more than 50\\% of all payments."
             ]
         },
         {
