@@ -2,6 +2,7 @@
 % !TEX program = Lualatex
 
 \input{./src/styles}
+\usepackage{lipsum}
 
 \begin{document}
 
@@ -23,7 +24,7 @@
 
     % Name
     \hspace{0.5em}
-    {\nameFont\color{primaryColorDark}\MakeUppercase{\luadirect{tex.sprint(data['personalData']['fullName'])}}\par}
+    {\nameFont\color{primaryColorTextDark}\MakeUppercase{\luadirect{tex.sprint(data['personalData']['fullName'])}}\par}
     \medskip
 
     % Job-profile title
@@ -44,7 +45,7 @@
 
 
     {\color{secondaryColor}\rule{\linewidth}{2pt}\par}\medskip
-
+    \lipsum
     % ----- Body ----- %
 
 \end{document}

@@ -3,7 +3,7 @@
 
 % Setting the basic page layout
 \documentclass[10pt,a4paper,ragged2e,withhyper,british]{src/components}
-\geometry{left=1.2cm,right=1.2cm,top=1.5cm,bottom=2cm,columnsep=0.75cm}
+\geometry{left=0cm,right=0cm,top=0cm,bottom=45pt,columnsep=0cm}
 
 %% Setting Fonts
 \usepackage[rm]{roboto}
@@ -13,18 +13,15 @@
 \newcommand{\nameFont}{\Huge\rmfamily\bfseries}
 \newcommand{\titleFont}{\large\bfseries}
 
-%% Setting Colors
-\definecolor{primaryColor}{HTML}{0039AC}
-\definecolor{primaryColorDark}{HTML}{001F5A}
-\definecolor{secondaryColor}{HTML}{F3890B}
-\definecolor{textColor}{HTML}{212834}
-\definecolor{pageColor}{HTML}{EEEEEE}
+
+%% Import the desired style
+\input{./src/styles/blue_and_charcoal}
 
 
 \AtBeginDocument{
     \pagestyle{fancy}
-    \pagecolor{pageColor}
-    \color{primaryColor}
+    \pagecolor{tertiaryColor}
+    \color{tertiaryColorText}
     \raggedright
     \tolerance=500
     \hyphenpenalty=501

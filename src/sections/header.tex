@@ -1,47 +1,58 @@
 % ----- HEADER -----
 
+\begin{tcolorbox}[
+   size=tight,
+   sharp corners,
+   enhanced,
+   interior style={left color=primaryColor!80!black, right color=primaryColor, shading = axis, rectangle, shading angle=135, anchor=north},
+   left=35pt,
+   right=90pt,
+   bottom=30pt,
+   top=30pt,
+]
 
-% We divide the header into two parts.
-% Left  - 25% of width - for Profile picture.
-% Right - 75% of width - for Info.
+   % We divide the header into two parts.
+   % Left  - 25% of width - for Profile picture.
+   % Right - 75% of width - for Info.
 
-% Left Part
-\begin{minipage}{0.3\textwidth}
-    \tikz\filldraw[color=secondaryColor, fill overzoom image={\luadirect{tex.sprint(data['personalData']['profilePic'])}}, ultra thick](-1,0) circle[radius=2];
-\end{minipage}
-%
-% Right Part
-\begin{minipage}{0.7\textwidth}
+   % Left Part
+   \begin{minipage}{0.3\textwidth}
+      \tikz\filldraw[color=secondaryColor, fill overzoom image={\luadirect{tex.sprint(data['personalData']['profilePic'])}}, ultra thick](-1,0) circle[radius=2];
+   \end{minipage}
+   %
+   % Right Part
+   \begin{minipage}{0.7\textwidth}
 
-%    Name
-    \hspace{0.5em}
-    {\nameFont\color{primaryColorDark}\MakeUppercase{\luadirect{tex.sprint(data['personalData']['fullName'])}}\par}
-    \medskip
+      % Name
+      \hspace{0.5em}
+      {\nameFont\color{primaryColorTextDark}\MakeUppercase{\luadirect{tex.sprint(data['personalData']['fullName'])}}\par}
+      \medskip
 
-%    Job-profile title
-    \hspace{0.5em}
-    {\titleFont\color{primaryColor}\luadirect{tex.sprint(data['personalData']['jobTitle'])}\par}
-    \medskip
+      % Job-profile title
+      \hspace{0.5em}
+      {\titleFont\color{primaryColorText}\luadirect{tex.sprint(data['personalData']['jobTitle'])}\par}
+      \medskip
 
-%    Tags
-    \smallskip
-    \begin{tabularx}{\linewidth}{ X X X }
-        \makeHeaderLinkTag{\faAt}{\luadirect{tex.sprint(data['personalData']['emailID'])}}{mailto:}
-        &
-        \makeHeaderInfoTag{\faPhone*}{\luadirect{tex.sprint(data['personalData']['mobileNo'])}}
-        &
-        \makeHeaderInfoTag{\faMapMarker*}{\luadirect{tex.sprint(data['personalData']['currentLocation'])}}
-        \\
-        \smallskip
-        \makeHeaderLinkTag{\faLinkedin}{\luadirect{tex.sprint(data['personalData']['linkedinID'])}}{https://linkedin.com/in/}
-        &
-        \smallskip
-        \makeHeaderLinkTag{\faGit}{\luadirect{tex.sprint(data['personalData']['gitlabID'])}}{https://gitlab.com/}
-        &
-        \smallskip
-        \makeHeaderLinkTag{\faGlobe}{\luadirect{tex.sprint(data['personalData']['webSite'])}}{http://}
-        \\
-    \end{tabularx}
+      % Tags
+      \smallskip
+      \begin{tabularx}{\linewidth}{ X X X }
+         \makeHeaderLinkTag{\faAt}{\luadirect{tex.sprint(data['personalData']['emailID'])}}{mailto:}
+         &
+         \makeHeaderInfoTag{\faPhone*}{\luadirect{tex.sprint(data['personalData']['mobileNo'])}}
+         &
+         \makeHeaderInfoTag{\faMapMarker*}{\luadirect{tex.sprint(data['personalData']['currentLocation'])}}
+         \\
+         \smallskip
+         \makeHeaderLinkTag{\faLinkedin}{\luadirect{tex.sprint(data['personalData']['linkedinID'])}}{https://linkedin.com/in/}
+         &
+         \smallskip
+         \makeHeaderLinkTag{\faGit}{\luadirect{tex.sprint(data['personalData']['gitlabID'])}}{https://gitlab.com/}
+         &
+         \smallskip
+         \makeHeaderLinkTag{\faGlobe}{\luadirect{tex.sprint(data['personalData']['webSite'])}}{http://}
+         \\
+      \end{tabularx}
 
 
-\end{minipage}
+   \end{minipage}
+\end{tcolorbox}

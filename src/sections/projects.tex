@@ -1,5 +1,5 @@
 % ----- PROJECTS -----
-\sectionTitle{Projects}
+\sectionTitle{Projects}{tertiaryColorTextDark}
 
 \directlua{
     for key,value in ipairs(data['projects']) do
@@ -14,7 +14,7 @@
         tex.print("\\smallskip\\normalsize")
         tex.print("\\projectStack{"..value['techStack'].."}")
         if (value['link'] and string.len(value['link']) > 0) then
-            tex.print("\\hfill \\textcolor{textColor}{Link:} \\textcolor{primaryColor}{\\href{"..value['link'].."}{\\faGlobe}}")
+            tex.print("\\hfill \\textcolor{tertiaryColorText}{Link:} \\textcolor{tertiaryColorTextLight}{\\href{"..value['link'].."}{\\faGlobe}}")
         end
         tex.print("\\smallskip")
 
@@ -22,7 +22,7 @@
         tex.print("\\setlength\\itemsep{0pt}")
 
         for detailKey,detailValue in ipairs(value['details']) do
-            tex.print("\\color{textColor}\\item{"..detailValue.."}")
+            tex.print("\\color{tertiaryColorText}\\item{"..detailValue.."}")
         end
         tex.print("\\end{itemize}")
     end
