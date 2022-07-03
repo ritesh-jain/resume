@@ -4,7 +4,7 @@
    size=tight,
    sharp corners,
    enhanced,
-   interior style={primaryColor},
+   interior style={left color=primaryColor!80!black, right color=primaryColor, shading = axis, rectangle, shading angle=135, anchor=north},
    left=35pt,
    right=90pt,
    bottom=30pt,
@@ -30,7 +30,7 @@
 
       % Job-profile title
       \hspace{0.5em}
-      {\titleFont\color{primaryColor}\luadirect{tex.sprint(data['personalData']['jobTitle'])}\par}
+      {\titleFont\color{primaryColorText}\luadirect{tex.sprint(data['personalData']['jobTitle'])}\par}
       \medskip
 
       % Tags

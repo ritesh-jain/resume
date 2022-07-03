@@ -39,22 +39,21 @@
 
 % ----- Footer ----- %
 \DTMsavenow{currentDate}
-\lfoot{Last updated on {\DTMfetchday{currentDate}} {\DTMenglishmonthname{\DTMfetchmonth{currentDate}}}, {\DTMfetchyear{currentDate}}}
+\lfoot{\textcolor{secondaryColorText}{Last updated on {\DTMfetchday{currentDate}} {\DTMenglishmonthname{\DTMfetchmonth{currentDate}}}, {\DTMfetchyear{currentDate}}}}
 \cfoot{}
-\rfoot{\textcolor{primaryColor}{\href{https://gitlab.com/ritesh-jain/resume/}{Made with \LaTeX}}}
+\rfoot{\textcolor{tertiaryColorText}{\href{https://gitlab.com/ritesh-jain/resume/}{Made with \LaTeX}}}
 
 % Common Components
 
-\newcommand{\sectionTitle}[2][]{
+\newcommand{\sectionTitle}[2]{
     \bigskip
     \bigskip
-    \ifstrequal{#1}{}{}{\marginpar{\vspace*{\dimexpr1pt-\baselineskip}\raggedright\input{#1}}}
-    {\color{primaryColorTextDark}\sectionHeaderStyle\MakeUppercase{#2}}\\[-1ex]
-    {\color{secondaryColor}\rule{\linewidth}{2pt}\par}\medskip
+    {\color{#2}\sectionHeaderStyle\MakeUppercase{#1}}\\
+    {\color{#2}\rule{\linewidth}{2pt}\par}\medskip
 }
 
 \newcommand{\listItemTitle}[1]{
-    {\large\color{primaryColor}#1}
+    {\large\color{tertiaryColorTextLight}#1}
 }
 
 \newcommand{\listItemSubtitle}[1]{
@@ -67,7 +66,7 @@
 
 \newcommand{\tagButton}[1]{
     \vspace{0.15ex}
-    \tikz[baseline]\node[anchor=base,draw=secondaryColor,rounded corners,inner xsep=1ex,inner ysep=0.75ex,text height=1.5ex,text depth=.25ex]{\textcolor{primaryColor}{#1}};
+    \tikz[baseline]\node[anchor=base,draw=secondaryColorTextLight,rounded corners,inner xsep=1ex,inner ysep=0.75ex,text height=1.5ex,text depth=.25ex]{\textcolor{secondaryColorText}{#1}};
 }
 
 \newcommand{\divider}{
@@ -75,7 +74,7 @@
 }
 
 \newcommand{\createTagsSection}[2]{
-    \sectionTitle{#1}
+    \sectionTitle{#1}{secondaryColorTextDark}
 
     \directlua{
         for key,value in ipairs(#2) do
@@ -87,11 +86,11 @@
 % Header Components.
 
 \newcommand{\makeHeaderInfoTag}[2]{
-    \mbox{\color{primaryColor}~#1\color{tertiaryColorText}#2}
+    \mbox{\color{primaryColorTextLight}~#1\color{primaryColorTextLight}#2}
 }
 
 \newcommand{\makeHeaderLinkTag}[3]{
-    \mbox{\color{primaryColor}~#1\href{#3#2}{\color{tertiaryColorText}#2}}
+    \mbox{\color{primaryColorTextLight}~#1\href{#3#2}{\color{primaryColorTextLight}#2}}
 }
 
 % Education Components.
