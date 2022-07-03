@@ -16,13 +16,15 @@
         tex.print("\\experiencePlace{"..value['location'].."}")
         tex.print("\\smallskip")
 
-        tex.print("\\begin{itemize}")
-        tex.print("\\setlength\\itemsep{0pt}")
 
-        for detailKey,detailValue in ipairs(value['details']) do
-            tex.print("\\color{textColor}\\item{"..detailValue.."}")
-        end
+         if (value['details']) then
+            tex.print("\\begin{itemize}")
+            tex.print("\\setlength\\itemsep{0pt}")
+            for detailKey,detailValue in ipairs(value['details']) do
+                tex.print("\\color{textColor}\\item{"..detailValue.."}")
+            end
+            tex.print("\\end{itemize}")
+         end
 
-        tex.print("\\end{itemize}")
     end
 }
