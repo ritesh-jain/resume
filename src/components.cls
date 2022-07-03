@@ -39,9 +39,17 @@
 
 % ----- Footer ----- %
 \DTMsavenow{currentDate}
-\lfoot{\textcolor{secondaryColorText}{Last updated on {\DTMfetchday{currentDate}} {\DTMenglishmonthname{\DTMfetchmonth{currentDate}}}, {\DTMfetchyear{currentDate}}}}
+\lfoot{
+    \hspace{20pt}
+    \textcolor{secondaryColorText}{
+        Last updated on {\DTMfetchday{currentDate}} {\DTMenglishmonthname{\DTMfetchmonth{currentDate}}}, {\DTMfetchyear{currentDate}}
+    }
+}
 \cfoot{}
-\rfoot{\textcolor{tertiaryColorText}{\href{https://gitlab.com/ritesh-jain/resume/}{Made with \LaTeX}}}
+\rfoot{\textcolor{tertiaryColorText}{
+    \href{https://gitlab.com/ritesh-jain/resume/}{Made with \LaTeX}}
+    \hspace{20pt}
+}
 
 % Common Components
 
