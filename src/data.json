@@ -54,8 +54,7 @@
         "Electron",
         "JavaFX",
         "Spring",
-        "TensorFlow",
-        "Keras"
+        "TensorFlow"
     ],
 
     "libraries": [
