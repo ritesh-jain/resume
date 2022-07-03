@@ -61,7 +61,7 @@
 }
 
 \newcommand{\listItemDate}[1]{
-    \hfill\small\makebox[0px][r]{\color{primaryColor}\faCalendar\color{tertiaryColorText}~#1}\\
+    \hfill\small\makebox[0px][r]{\color{tertiaryColorTextLight}\faCalendar\color{tertiaryColorText}~#1}\\
 }
 
 \newcommand{\tagButton}[1]{
@@ -70,7 +70,7 @@
 }
 
 \newcommand{\divider}{
-    \textcolor{secondaryColor}{\hdashrule{\linewidth}{0.6pt}{0.5ex}}\medskip
+    \textcolor{tertiaryColorTextDark}{\hdashrule{\linewidth}{0.6pt}{0.5ex}}\medskip
 }
 
 \newcommand{\createTagsSection}[2]{
@@ -96,31 +96,31 @@
 % Education Components.
 
 \newcommand{\educationGrade}[1]{
-    \small\makebox[0.5\linewidth][l]{\color{primaryColor}\faGraduationCap\color{tertiaryColorText}~#1}\\
+    \small\makebox[0.5\linewidth][l]{\color{tertiaryColorTextLight}\faGraduationCap\color{tertiaryColorText}~#1}\\
 }
 
 % Experience Components.
 
 \newcommand{\experienceInfo}[1]{
-    \small\makebox[0px][l]{\color{primaryColor}\faBriefcase\color{tertiaryColorText}~#1}
+    \small\makebox[0px][l]{\color{tertiaryColorTextLight}\faBriefcase\color{tertiaryColorText}~#1}
 }
 
 \newcommand{\experiencePlace}[1]{
-    \hfill\small\makebox[0px][r]{\color{primaryColor}\faMapMarker\color{tertiaryColorText}~#1}
+    \hfill\small\makebox[0px][r]{\color{tertiaryColorTextLight}\faMapMarker\color{tertiaryColorText}~#1}
 }
 
 % Achievements Components.
 
 \newcommand{\achievementTitle}[1]{
-    \begin{tabularx}{1.2\linewidth}{@{}m{2em} @{\hspace{1ex}} >{\raggedright\arraybackslash}X@{}}
-        \multirow{2}{*}{\Large\color{primaryColor}{\faTrophy}} & \multirow{2}{\linewidth}{\bfseries\textcolor{primaryColor}{#1}}\\
+    \begin{tabularx}{1\linewidth}{@{}m{2em} @{\hspace{1ex}} >{\raggedright\arraybackslash}X@{}}
+        \multirow{2}{*}{\Large\color{secondaryColorTextLight}{\faTrophy}} & \multirow{2}{\linewidth}{\bfseries\textcolor{secondaryColorText}{#1}}\\
     \end{tabularx}
     \smallskip
 }
 
 \newcommand{\achievementInfo}[1]{
-    \begin{minipage}{1.2\linewidth}
-        \normalsize\color{tertiaryColorText}#1
+    \begin{minipage}{1\linewidth}
+        \normalsize\color{secondaryColorText}#1
     \end{minipage}
     \medskip
 }
@@ -128,5 +128,5 @@
 % Project Components.
 
 \newcommand{\projectStack}[1]{
-    \small\makebox[0.5\linewidth][l]{\color{primaryColor}\faInfoCircle\color{primaryColor}\textbf{\textit{~#1}}}
+    \small\makebox[0.5\linewidth][l]{\color{tertiaryColorTextLight}\faInfoCircle\color{tertiaryColorTextLight}\textbf{\textit{~#1}}}
 }

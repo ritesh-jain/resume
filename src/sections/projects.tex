@@ -14,7 +14,7 @@
         tex.print("\\smallskip\\normalsize")
         tex.print("\\projectStack{"..value['techStack'].."}")
         if (value['link'] and string.len(value['link']) > 0) then
-            tex.print("\\hfill \\textcolor{tertiaryColorText}{Link:} \\textcolor{primaryColor}{\\href{"..value['link'].."}{\\faGlobe}}")
+            tex.print("\\hfill \\textcolor{tertiaryColorText}{Link:} \\textcolor{tertiaryColorTextLight}{\\href{"..value['link'].."}{\\faGlobe}}")
         end
         tex.print("\\smallskip")
 
