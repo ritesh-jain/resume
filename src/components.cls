@@ -47,7 +47,7 @@
 }
 \cfoot{}
 \rfoot{\textcolor{tertiaryColorText}{
-    \href{https://gitlab.com/ritesh-jain/resume/}{Made with \LaTeX}}
+    \href{https://gitlab.com/ritesh-jain/resume/}{Source code - Latex}}
     \hspace{20pt}
 }
 

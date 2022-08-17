@@ -1,8 +1,9 @@
 {
     "personalData": {
         "fullName": "Ritesh Jain",
-        "jobTitle": "Fullstack Developer / Tech. Lead",
+        "jobTitle": "Product Architect / Tech. Lead",
         "profilePic": "./src/res/profile_pic",
+        "QRCode": "./src/res/qr_code",
         "emailID": "riteshjain@mail.com",
         "mobileNo": "+91-8448138800",
         "currentLocation": "Noida, India",
@@ -21,16 +22,15 @@
     ],
 
     "techSkills": [
-        "Cross-Platform Apps",
-        "Responsive UI",
-        "REST API",
-        "Unit Testing",
-        "SQL",
-        "NoSqL",
+        "Cross-Platform UI",
+        "Microservices",
+        "Databases",
+        "Unit Tests \\& TDD",
         "AWS",
         "CI/CD",
         "Docker",
-        "GIT"
+        "GIT",
+        "Azure"
     ],
 
     "languages": [
@@ -39,7 +39,7 @@
         "Java",
         "Python",
         "PHP",
-        "Shell Script",
+        "BASH",
         "LaTeX"
     ],
 
@@ -47,9 +47,7 @@
         "Node.js",
         "Angular",
         "React",
-        "Vue.js",
         "Express",
-        "NestJS",
         "Ionic",
         "Electron",
         "JavaFX",
@@ -65,27 +63,26 @@
         "Tailwind"
     ],
 
-    "aboutMe": "Software engineer with 6+ years experience in commercial application development. Proficient at managing all stages of the software development life-cycle. In previous roles, I have experience of leading and mentoring teams of various sizes.",
+    "aboutMe": "Software engineer with 6+ years experience in commercial application development. Have developed applications from scratch, proficient at managing all stages of the software development life-cycle. Experienced in mentoring teams and taking end to end ownership.",
 
     "education": [
         {
-            "degree": "M.Sc.(Integrated) Chemistry",
+            "degree": "BS and MS (Chemistry)",
             "institution": "IIT Kanpur",
-            "date": "2016",
-            "grade": "CPI: 5.8"
+            "date": "2016"
         }
     ],
 
     "experience": [
         {
             "company": "ORMAE",
-            "position": "Senior Software Developer",
+            "position": "Senior Software Engineer",
             "duration": "Feb 2022 - Present",
             "companyInfo": "Industry leading Optimization and Data Science solutions provider",
             "location": "Bengaluru",
             "details": [
-                "Worked on a big-data project for a Fortune 500 client.",
-                "Headed the optimization of backend service to improve data handling by 300\\%."
+                "Undertook a big-data project for international Fortune 500 client.",
+                "Supervised the optimization of backend services to improve data handling by 300\\%."
             ]
         },
         {
@@ -96,7 +93,7 @@
             "location": "Bengaluru",
             "details": [
                 "Handled development and maintenance responsibility of Payments page.",
-                "Integrated new payment gateways from scratch, which now account for more than 50\\% of all payments."
+                "Integrated new payment gateways from scratch, which now account for more than 50\\% of all transactions."
             ]
         },
         {
@@ -107,7 +104,7 @@
             "location": "Noida",
             "details": [
                 "Spearheaded the Ujala-Care project. Handled full responsibility of the project and reported directly to the CTO.",
-                "Created cross platform mobile apps for Android and iOS. Also wrote the server-side code, database, APIs, etc."
+                "Created cross platform mobile apps for Android and iOS. Also implemented the server-side APIs, Databases, etc."
             ]
         },
         {
@@ -140,7 +137,7 @@
         },
         {
             "title": "IIT-JEE all India rank 3592",
-            "description": "Ranked in the top 1\\% of about 400 Thousand students who appeared in JEE 2008."
+            "description": "Ranked in the top 1\\% of about 400,000 students who appeared in JEE 2008."
         },
         {
             "title": "Senior Math Olympiad (Delhi) 2004",
