@@ -1,7 +1,7 @@
 {
     "personalData": {
         "fullName": "Ritesh Jain",
-        "jobTitle": "Product Architect / Tech. Lead",
+        "jobTitle": "Lead Engineer",
         "profilePic": "./src/res/profile_pic",
         "QRCode": "./src/res/qr_code",
         "emailID": "riteshjain@mail.com",
@@ -13,21 +13,30 @@
     },
 
     "interests": [
-        "Software",
+        "Software Development",
+        "Web Dev",
         "DevOps",
         "AI/ML",
-        "Blockchain",
         "Automation",
         "IoT"
     ],
 
+    "softSkills": [
+        "Communication",
+        "Leadership",
+        "Problem-solving",
+        "Mentoring",
+        "Collaboration",
+        "Adaptability",
+        "Critical Thinking",
+        "Decision-making"
+    ],
     "techSkills": [
         "Cross-Platform UI",
         "Microservices",
         "Databases",
         "Unit Tests \\& TDD",
         "AWS",
-        "CI/CD",
         "Docker",
         "GIT",
         "Azure"
@@ -38,8 +47,8 @@
         "TypeScript",
         "Java",
         "Python",
-        "PHP",
         "BASH",
+        "SQL",
         "LaTeX"
     ],
 
@@ -51,7 +60,7 @@
         "Ionic",
         "Electron",
         "JavaFX",
-        "Spring",
+        "SpringBoot",
         "TensorFlow"
     ],
 
@@ -63,7 +72,7 @@
         "Tailwind"
     ],
 
-    "aboutMe": "Software engineer with 6+ years experience in commercial application development. Have developed applications from scratch, proficient at managing all stages of the software development life-cycle. Experienced in mentoring teams and taking end to end ownership.",
+    "aboutMe": "Results-oriented Lead Engineer with 9+ years of experience in architecting, developing, and delivering impactful software solutions across diverse domains. Proven expertise in leading engineering teams, fostering technical excellence, and driving projects from conception to completion. Strong capabilities in full-stack development, cloud architecture, and DevOps, with a passion for building scalable and maintainable systems.",
 
     "education": [
         {
@@ -75,14 +84,14 @@
 
     "experience": [
         {
-            "company": "ORMAE",
-            "position": "Senior Software Engineer",
-            "duration": "Feb 2022 - Present",
-            "companyInfo": "Industry leading Optimization and Data Science solutions provider",
+            "company": "Angel One Limited",
+            "position": "SDE 3",
+            "duration": "Jan 2023 - Present",
+            "companyInfo": "Indian stockbroking company",
             "location": "Bengaluru",
             "details": [
-                "Undertook a big-data project for international Fortune 500 client.",
-                "Supervised the optimization of backend services to improve data handling by 300\\%."
+                "Led frontend design and development of business critical P0 services, ensuring high availability and seamless backend integration.",
+                "Improved Trading Charts P99 page-load performance by 50\\%, mentored junior engineers, and drove technical excellence."
             ]
         },
         {
@@ -117,16 +126,6 @@
                 "Lead the 3-member team responsible for developing iOS app. Supervised all co-ordination with Android team.",
                 "Handled all the Artificial Intelligence and Machine Learning related work at the company. Also held the responsibility of R\\&D related to possible future projects."
             ]
-        },
-        {
-            "company": "Invide Labs",
-            "position": "Tech Lead and Co-Founder",
-            "duration": "Aug 2016-Aug 2017",
-            "companyInfo": "Automation and Services based startup",
-            "location": "Gurgaon",
-            "details": [
-                "Lead the development of multiple cross-platform Desktop apps that help Developers increase their productivity."
-            ]
         }
     ],
 
@@ -155,14 +154,26 @@
 
     "projects": [
         {
+            "name": "AngelOne Trading Charts",
+            "organization": "Angel One Limited",
+            "date": "2023-25",
+            "techStack": "Typescript, Svelte, ESLint, Jest, Webpack, Terraform",
+            "details": [
+                "Led the development of a new Trading Charts service with focus on High Availability and Performance",
+                "Implemented CI\\/CD optimizations using Docker and Terraform, streamlining the deployment process and improving reliability.",
+                "Conceptualized, designed, and developed high-complexity features like the IO Profile indicator, enhancing the user experience and expanding the functionality of the trading platform."
+            ],
+            "link": "https://www.angelone.in/trade-platform"
+        },
+        {
             "name": "RummyCulture",
             "organization": "Gameskraft",
-            "date": "2020-21",
+            "date": "2020-22",
             "techStack": "Typescript, jQuery, Vue.js, Express, MongoDB, redis, AWS",
             "details": [
-                "Maintained cross-platform gaming app with lakhs of active users. Handled frontend, server, APIs, DB queries, etc.",
+                "Developed cross-platform gaming app with lakhs of active users and handled Frontend, Server APIs, DB queries",
                 "App holds the Guinness world record for 'Largest online rummy tournament' with 109,000 participants",
-                "Spearheaded the frontend codebase migration from jQuery to Vue.js"
+                "Led frontend migration from jQuery to Vue.js, improving application performance under high-load conditions and maintainability ."
             ],
             "link": "https://www.rummyculture.com/"
         },
@@ -172,9 +183,9 @@
             "date": "2019",
             "techStack": "Typescript, Angular 7, Ionic 4, D3.js, MongoDB, Express, BLE",
             "details": [
-                "Created cross-platform mobile app from scratch to monitor various bio-medical parameters for critical patients.",
-                "Wrote the server-side code to sync and store the data using Node.js, Express, MongoDB, etc.",
-                "Implemented Machine learning Algorithms to give advance warning of various medical issues based on that data."
+                "Developed cross-platform app, for critical patients, to monitor various bio-medical parameters.",
+                "Developed the server-side APIs to sync and store the data using Node.js, Express, MongoDB",
+                "Implemented Machine learning Algorithms for early warning of various medical issues"
             ],
             "link": ""
         },
@@ -184,8 +195,8 @@
             "date": "2019",
             "techStack": "JavaScript, HTML, CSS, Node.js, AngularJS, Web sockets",
             "details": [
-                "Maintained and handled bug-fixes for a SaaS type web app that was already serving many clients.",
-                "Added new features based on requests from old and new clients. Expanded the app with new features like real time Desktop notifications, Database optimization, etc."
+                "Developed and Maintained a SaaS web app that served 100+ daily active clients.",
+                "Expanded the app with new features, like real time Desktop notifications and Database optimization."
             ],
             "link": "https://www.adurcup.com/"
         },
@@ -206,22 +217,10 @@
             "date": "2017-18",
             "techStack": "JavaScript, Swift, HTML, CSS(LESS), XCode, Angular5, Vue.js, REST",
             "details": [
-                "Developed a cross-platform mobile app for Android and iOS with a complex and heavy UI and server-side APIs.",
-                "Served as the Team Leader of iOS team. Ensured proper coordination among team members and with other teams."
+                "Developed cross-platform mobile app with a highly complex UI and server-side APIs",
+                "Led the iOS team, ensuring co-ordination among members and with other teams"
             ],
-            "link": "https://apps.apple.com/us/app/graspio-studio/id1317755288"
-        },
-        {
-            "name": "GraspIO Website",
-            "organization": "GraspIO",
-            "date": "2017-18",
-            "techStack": "JavaScript, HTML, CSS(LESS), jQuery, Bootstrap, Express, AWS",
-            "details": [
-                "Developed the website with rich UI elements and responsive design.",
-                "Implemented various optimizations to enhance site performance and load times.",
-                "Handled responsibility for maintenance and updating of the project."
-            ],
-            "link": "https://www.grasp.io/"
+            "link": "https://web.archive.org/web/20230128032434/https://apps.apple.com/us/app/graspio-studio/id1317755288"
         },
         {
             "name": "User Activity Classification",
@@ -240,8 +239,8 @@
             "date": "2016",
             "techStack": "JAVA, Spring, JDBC, JavaScript, Node.js, Electron",
             "details": [
-                "Worked on a native desktop software to keep track of the foreground activities on computer and display the data in an intuitive interface.",
-                "Implemented a fully functional chat client inside the software with features such as file sharing, chat groups, etc."
+                "Worked on a native desktop software to keep track of the foreground activities",
+                "Implemented a chat client with features like file sharing and chat groups"
             ],
             "link": "https://flow.invidelabs.com/"
         }

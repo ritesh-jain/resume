@@ -42,13 +42,16 @@
 \lfoot{
     \hspace{20pt}
     \textcolor{secondaryColorText}{
-        Last updated on {\DTMfetchday{currentDate}} {\DTMenglishmonthname{\DTMfetchmonth{currentDate}}}, {\DTMfetchyear{currentDate}}
+        Updated {\DTMenglishmonthname{\DTMfetchmonth{currentDate}}}, {\DTMfetchyear{currentDate}}
+        \href{https://gitlab.com/ritesh-jain/resume/}{(source)}
     }
 }
 \cfoot{}
-\rfoot{\textcolor{tertiaryColorText}{
-    \href{https://gitlab.com/ritesh-jain/resume/}{Source code - Latex}}
-    \hspace{20pt}
+\rfoot{
+%    \textcolor{tertiaryColorText}{
+%        \href{https://gitlab.com/ritesh-jain/resume/}{Source code - Latex}
+%    }
+%    \hspace{20pt}
 }
 
 % Common Components

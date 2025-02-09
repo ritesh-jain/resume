@@ -12,12 +12,12 @@
 ]
 
    % We divide the header into two parts.
-   % Left  - 25% of width - for Profile picture.
-   % Right - 75% of width - for Info.
+   % Left  - 30% of width - for Profile picture.
+   % Right - 70% of width - for Info.
 
    % Left Part
    \begin{minipage}{0.3\textwidth}
-      \tikz\filldraw[color=primaryColorTextDark, fill overzoom image={\luadirect{tex.sprint(data['personalData']['profilePic'])}}, ultra thick](-1,0) circle[radius=2];
+%      \tikz\filldraw[color=primaryColorTextDark, fill overzoom image={\luadirect{tex.sprint(data['personalData']['profilePic'])}}, ultra thick](-1,0) circle[radius=2];
    \end{minipage}
    %
    % Right Part
