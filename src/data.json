@@ -31,6 +31,7 @@
         "Critical Thinking",
         "Decision-making"
     ],
+
     "techSkills": [
         "Cross-Platform UI",
         "Microservices",
@@ -84,6 +85,7 @@
 
     "experience": [
         {
+            "include": true,
             "company": "Angel One Limited",
             "position": "SDE 3",
             "duration": "Jan 2023 - Present",
@@ -95,6 +97,7 @@
             ]
         },
         {
+            "include": true,
             "company": "Gameskraft",
             "position": "Senior Software Developer",
             "duration": "March 2020 - Feb 2022",
@@ -106,6 +109,7 @@
             ]
         },
         {
+            "include": true,
             "company": "Amar Ujala",
             "position": "Software Developer",
             "duration": "June 2019 - Feb 2020",
@@ -117,6 +121,7 @@
             ]
         },
         {
+            "include": true,
             "position": "Full Stack Developer",
             "company": "GraspIO",
             "duration": "Aug 2017-March 2019",
@@ -125,6 +130,17 @@
             "details": [
                 "Lead the 3-member team responsible for developing iOS app. Supervised all co-ordination with Android team.",
                 "Handled all the Artificial Intelligence and Machine Learning related work at the company. Also held the responsibility of R\\&D related to possible future projects."
+            ]
+        },
+        {
+            "include": true,
+            "company": "Invide Labs",
+            "position": "Tech Lead and Co-Founder",
+            "duration": "June 2016-Aug 2017",
+            "companyInfo": "Automation and Services based startup",
+            "location": "Gurgaon",
+            "details": [
+                "Lead the development of multiple cross-platform Desktop apps that help Developers increase their productivity."
             ]
         }
     ],
